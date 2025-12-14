@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scooter's Christmas Pajama Bash — Live!</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent; /* fully transparent overlay */
+    overflow: hidden;
+  }
+
+  .scrolling-container {
+    position: fixed;
+    bottom: 50px;
+    width: 100%;
+    height: 80px;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .scrolling-text {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: 36px;
+    color: white;
+    text-shadow: 2px 2px 6px black; /* ensures readability */
+    animation: scroll 120s linear infinite;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+</style>
+</head>
+<body>
+  <div class="scrolling-container">
+    <div class="scrolling-text">
+      🎄🎉🛷 You are watching Live from Brownwood Paddock Square in The Villages, Florida! 🎁✨ 
+      This is Scooter's Christmas Pajama Bash from 4-9pm! 🎶❄️🎅🎁🍪🎶 
+      Cookies, Hot Cocoa, Dancing, Photo Booth, Caroling & Prizes! Family fun & Games 🎯🎲🎉 
+      Photo ops & Memories 📸✨🎊🎄 Celebrate the Season with Us!
+    </div>
+  </div>
+</body>
+</html>
